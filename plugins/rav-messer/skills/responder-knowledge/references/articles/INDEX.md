@@ -1,6 +1,6 @@
 # Offline Responder article catalog
 
-Generated from the official Responder knowledge base at 2026-11-29.
+Generated from the official Responder knowledge base at 2026-12-06.
 Search this directory with `rg -n "<Hebrew or English term>" references/articles/`.
 
 ## Categories
@@ -17,7 +17,7 @@ Search this directory with `rg -n "<Hebrew or English term>" references/articles
 - [רשימות](#רשימות) — 10 articles
 - [שליחת sms](#שליחת-sms) — 3 articles
 - [שליחת מיילים](#שליחת-מיילים) — 20 articles
-- [תוספים של רב מסר](#תוספים-של-רב-מסר) — 4 articles
+- [תוספים של רב מסר](#תוספים-של-רב-מסר) — 5 articles
 
 ## אוטומציות
 
@@ -209,3 +209,4 @@ Search this directory with `rg -n "<Hebrew or English term>" references/articles
 - [תוסף הוובינרים של רב מסר](תוסף-הוובינרים-של-רב-מסר-f741c4e5.md)
 - [תוסף הטפסים של רב מסר ל-wordpress](תוסף-הטפסים-של-רב-מסר-ל-wordpress-b7892652.md)
 - [תוסף רב-מסר ל-woocommerce](תוסף-רב-מסר-ל-woocommerce-834504aa.md)
+- [תיבת הסכמה לדיוור בטפסים בוורדפרס](תיבת-הסכמה-לדיוור-בטפסים-בוורדפרס-df0e3d1b.md)

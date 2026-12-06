@@ -108,7 +108,7 @@ Match the user's request to a row. Many requests map to more than one area.
 <!-- BEGIN GENERATED OFFLINE ARTICLE INDEX -->
 ### Offline article corpus (generated)
 
-The complete local corpus contains **152 articles**, refreshed 2026-11-29.
+The complete local corpus contains **153 articles**, refreshed 2026-12-06.
 Read `references/articles/INDEX.md` to find an article by category or title, or search
 `references/articles/` with `rg`. These files are sufficient for answering without internet access.
 
@@ -124,5 +124,5 @@ Read `references/articles/INDEX.md` to find an article by category or title, or 
 - רשימות: 10 articles
 - שליחת sms: 3 articles
 - שליחת מיילים: 20 articles
-- תוספים של רב מסר: 4 articles
+- תוספים של רב מסר: 5 articles
 <!-- END GENERATED OFFLINE ARTICLE INDEX -->
