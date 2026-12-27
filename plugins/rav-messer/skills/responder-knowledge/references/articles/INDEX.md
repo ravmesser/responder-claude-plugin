@@ -1,6 +1,6 @@
 # Offline Responder article catalog
 
-Generated from the official Responder knowledge base at 2026-12-06.
+Generated from the official Responder knowledge base at 2026-12-27.
 Search this directory with `rg -n "<Hebrew or English term>" references/articles/`.
 
 ## Categories
@@ -16,7 +16,7 @@ Search this directory with `rg -n "<Hebrew or English term>" references/articles
 - [רב מסר ומערכות חיצוניות](#רב-מסר-ומערכות-חיצוניות) — 19 articles
 - [רשימות](#רשימות) — 10 articles
 - [שליחת sms](#שליחת-sms) — 3 articles
-- [שליחת מיילים](#שליחת-מיילים) — 20 articles
+- [שליחת מיילים](#שליחת-מיילים) — 21 articles
 - [תוספים של רב מסר](#תוספים-של-רב-מסר) — 5 articles
 
 ## אוטומציות
@@ -183,6 +183,7 @@ Search this directory with `rg -n "<Hebrew or English term>" references/articles
 ## שליחת מיילים
 
 - [איך יוצרים ניסוי בדיוורים (a-b test)](איך-יוצרים-ניסוי-בדיוורים-a-b-test-8768fe4e.md)
+- [איך לשמור על רקע כהה במייל במצב כהה (Dark Mode)?](איך-לשמור-על-רקע-כהה-במייל-במצב-כהה-dark-mode-020368a2.md)
 - [איך לשמור תבנית בעיצוב אישי ולהשתמש בה לדיוור](איך-לשמור-תבנית-בעיצוב-אישי-ולהשתמש-בה-לדיוור-6bf3341e.md)
 - [איך משנים שם של דיוור](איך-משנים-שם-של-דיוור-d7e7857f.md)
 - [איך שולחים דיוור חדש](איך-שולחים-דיוור-חדש-d6c370fb.md)
